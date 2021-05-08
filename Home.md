@@ -5,3 +5,7 @@ Welcome to the Culturistes wiki project. This doc help the 2 developers of this 
 # Summary
 ## Api
 ### [1. Api routes](https://github.com/Culturistes/api/wiki/Api-routes)
+
+## Minigames
+
+### [1. Minigame Tags](https://github.com/Culturistes/api/wiki/Minigame-Tags)
