@@ -1,6 +1,9 @@
 # Minigame Tags
 Liste of the differentes Minigames tags.
 ## List of tags
-* lme : La majorité l'emporte
-* quiz : Le quiz
-* coc : Ché où ça
+
+| Name | Tag |
+| :---------------------| :------- |
+| La majorité l'emporte | lme |
+| Le quiz | quiz |
+| Ché où ça | coc |
