@@ -4,7 +4,7 @@ All routes begin by `/api/`
 Get routes return a list of questions depending the [Minigame Tag](https://github.com/Culturistes/api/wiki/Minigame-Tags).
 ### How to use
 
-```http
+```
   GET /api/{tag}/get?n={n}
 ```
 
@@ -14,7 +14,7 @@ Get routes return a list of questions depending the [Minigame Tag](https://githu
 | `n`      | `int` | **Required**. Number of questions that we want |
 
 ### Example
-```http
+```
   GET https//api.culturiste.remiruc.fr/api/quiz/get?n=10
 ```
 
