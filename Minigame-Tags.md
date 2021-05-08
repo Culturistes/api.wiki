@@ -1,5 +1,4 @@
-# Minigame Tags
-Liste of the differentes Minigames tags.
+List of the differentes Minigames tags.
 ## List of tags
 
 | Name | Tag |
