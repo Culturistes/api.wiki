@@ -10,7 +10,7 @@ Get routes return a list of questions depending the [Minigame Tag](https://githu
 
 Where {[tag](https://github.com/Culturistes/api/wiki/Minigame-Tags)} is the tag of the Minigame and {n} the number of questions that we want.
 
-### Exemple
+### Example
 `https//api.culturiste.remiruc.fr/api/quiz/get?n=10`
 
 Return 10 random questions from the quiz minigame.
