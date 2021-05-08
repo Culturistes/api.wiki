@@ -6,9 +6,9 @@ All routes begin by `/api/`
 ### How to use
 Get routes return a list of questions depending the [Minigame Tag](https://github.com/Culturistes/api/wiki/Minigame-Tags).
 
-`/api/{[tag](https://github.com/Culturistes/api/wiki/Minigame-Tags)}/get?n={n}`
+`/api/{tag}/get?n={n}`
 
-Where {tag} is the tag of the Minigame and {n} the number of questions that we want.
+Where {[tag](https://github.com/Culturistes/api/wiki/Minigame-Tags)} is the tag of the Minigame and {n} the number of questions that we want.
 
 ### Example
 `https//api.culturiste.remiruc.fr/api/quiz/get?n=10`
