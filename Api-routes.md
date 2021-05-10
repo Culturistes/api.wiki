@@ -15,7 +15,7 @@ Get routes return a list of questions depending the [Minigame Tag](https://githu
 
 ### Example
 ```
-  GET https//api.culturiste.remiruc.fr/api/quiz/get?n=10
+  GET https://api.culturiste.remiruc.fr/api/quiz/get?n=10
 ```
 
 Return 10 random questions from the quiz minigame.
