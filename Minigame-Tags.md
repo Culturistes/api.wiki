@@ -6,3 +6,4 @@ List of the differentes Minigames tags.
 | La majorité l'emporte | lme |
 | Le quiz | quiz |
 | Ché où ça | coc |
+| La bonne franquette | lbf |
